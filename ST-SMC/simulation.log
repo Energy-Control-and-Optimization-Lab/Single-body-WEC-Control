@@ -5,7 +5,7 @@ Initializing the Simulation Class...
 	Case Dir: /home/nova/Documents/WEC/Controllers/ST-SMC 
 
 WEC-Sim Pre-processing ...   
-Elapsed time is 0.795536 seconds.
+Elapsed time is 0.874373 seconds.
 
 WEC-Sim Simulation Settings:
 	Start Time                     (sec) = 0
@@ -39,6 +39,6 @@ List of PTO(s): Number of PTOs = 1
 
 List of Constraint(s): No Constraint in the system
 
-Elapsed time is 1.175798 seconds.
+Elapsed time is 0.076058 seconds.
 
 Simulating the WEC device defined in the SimMechanics model /home/nova/Documents/WEC/Controllers/ST-SMC/ellipsoid_ST_SMC.slx...   

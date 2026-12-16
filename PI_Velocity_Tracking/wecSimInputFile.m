@@ -75,12 +75,12 @@ F_sat = 1e14;
 
 %% Controller gains
 % From ga search
-Kp = 1.945551292044792e+06;
-Ki = 5.156401784924871e+03;
+%Kp = 1.945551292044792e+06;
+%Ki = 5.156401784924871e+03;
 
 % Gains from refined grid search
-%Kp = 2.754e6;
-%Ki = 515.64;
+Kp = 2.754e6;
+Ki = 515.64;
 
 
 

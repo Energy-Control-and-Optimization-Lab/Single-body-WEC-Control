@@ -47,7 +47,7 @@ disp(mean(controllersOutput.power(startInd:endInd,3)) / 1e3);
 
 dtime = diff(controllersOutput.time);
 energy = controllersOutput.power(1:end-1,3).*dtime;
-accEnergy = -cumsum(energy);
+accEnergy = cumsum(energy);
 
 figure()
 plot(controllersOutput.time(1:end-1),accEnergy)
@@ -58,4 +58,4 @@ xlabel('Time (s)')
 disp("Total Accumulated Energy (MJ): ")
 disp(accEnergy(end) / 1e6)
 
-save('..\Results\ControlFLC')
+%save('..\Results\ControlFLC')
